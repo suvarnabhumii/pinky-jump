@@ -6,6 +6,14 @@ Projek ini dibuat sebagai bagian dari pembelajaran praktis dalam pengembangan pe
 
 ---
 
+## 📸 Gameplay Screenshots
+
+| Main Menu | Gameplay Level |
+| :---: | :---: |
+| ![Main Menu](Screenshots/main_menu.png) | ![Gameplay](Screenshots/gameplay.png) |
+
+---
+
 ## ✨ Fitur Utama Game
 
 * **Sistem Pergerakan Smooth:** Implementasi gerakan horizontal dan mekanik lompatan yang presisi menggunakan komponen *Rigidbody2D*, lengkap dengan fitur *Jump Cut Multiplier* (lompatan fleksibel tergantung durasi pencetan tombol).
@@ -35,6 +43,7 @@ Projek ini dibuat sebagai bagian dari pembelajaran praktis dalam pengembangan pe
 * `📁 Assets/Scripts` : Berisi seluruh logika kodingan C# (seperti `PlayerController.cs` dan `MovingBlock.cs`).
 * `📁 Assets/Scenes` : Berisi arsitektur level game (*SampleScene/MainMenu*, *Level1*, *Level2*, *Level3*).
 * `📁 ProjectSettings` : Berisi konfigurasi global engine, termasuk pengaturan Input, Tag (*Player, Checkpoint, MovingBlock*), dan urutan *Build Index*.
+* `📁 Screenshots`   : Berisi dokumentasi gambar dan cuplikan tampilan visual gameplay.
 
 ---
 
