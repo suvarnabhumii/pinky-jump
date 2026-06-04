@@ -8,9 +8,9 @@ Projek ini dibuat sebagai bagian dari pembelajaran praktis dalam pengembangan pe
 
 ## 📸 Gameplay Screenshots
 
-| Main Menu | Gameplay Level |
-| :---: | :---: |
-| ![Main Menu](Screenshots/main_menu.png) | ![Gameplay](Screenshots/gameplay.png) |
+| Main Menu | Level 1 | Level 2 | Level 3 |
+| :---: | :---: | :---: | :---: |
+| ![Main Menu](Screenshots/Main%20Menu.png) | ![Level 1](Screenshots/Level%201.png) | ![Level 2](Screenshots/Level%202.png) | ![Level 3](Screenshots/Level%203.png) |
 
 ---
 
